@@ -247,8 +247,3 @@ than assuming values.
 -   **Student:** Dhruv Bihani
 -   **Institute:** Thapar Institute of Engineering & Technology
 -   **Course:** UCS553 -- Enterprise Web Application
-
-------------------------------------------------------------------------
-
-Keep credentials and private configuration values outside the public
-repository.
